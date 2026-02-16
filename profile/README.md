@@ -1,4 +1,4 @@
-# Quantum Transler Learning to Boost Dementia Detection
+# Quantum Transfer Learning to Boost Dementia Detection
 
 This organization hosts the research and development files for
 an Undergraduate Research project focused on leveraging
